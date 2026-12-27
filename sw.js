@@ -1,5 +1,5 @@
 /* 消费者行为学 · 期末通关 —— 离线缓存 Service Worker */
-var CACHE_NAME = 'xfz-final-v1';
+var CACHE_NAME = 'xfz-final-v2';
 var APP_SHELL = [
   './',
   './index.html',
