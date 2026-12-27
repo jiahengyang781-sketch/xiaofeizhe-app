@@ -27,7 +27,7 @@
 
 ## 进度保存在哪里
 
-- 网页版和单文件版：保存在当前浏览器的本机存储里；换浏览器、换设备或清理站点数据不会同步。
+- 在线网页版和电脑离线单文件版：保存在当前浏览器的本机存储里；两者属于不同来源，进度也互不相通。换浏览器、换设备或清理站点数据不会同步。
 - 安卓 App：保存在 App 自己的本机存储里，和网页版互不相通；卸载 App 会清除进度。
 - 在线网页版可通过浏览器菜单「添加到主屏幕」像应用一样打开，首次打开后会缓存，之后断网也能看。
 
@@ -38,7 +38,8 @@
 - `app.css`、`app.js`、`build_site.py`：界面样式、全部交互逻辑、把资源内联成单文件 `index.html` 并生成 `site/`。
 - `manifest.webmanifest`、`sw.js`、`icon-192.png`、`icon-512.png`：在线网页版的 PWA 安装与离线缓存文件。
 - `android-build/`：离线 WebView 壳与 `build_apk.ps1` 打包脚本，输出 `android-build/out/xiaofeizhe-1.0.apk`。
-- `test_xfz.js`：Chrome DevTools Protocol 自动化测试（桌面 1440×1000 与手机 390×844 两套视口、真实点击、刷新后持久化、刷新后错题本仍在、移动端无横向溢出）；最终结果 84 项全过。
+- `test_xfz.js`：Chrome DevTools Protocol 本地自动化测试（桌面 1440×1000 与手机 390×844 两套视口、真实点击、刷新后持久化、刷新后错题本仍在、移动端无横向溢出）；最终结果 84 项全过。
+- `test_live.js`：线上冒烟测试，验证 HTTPS 页面、PWA 清单、Service Worker 激活及断网后刷新仍能打开。
 
 ```powershell
 # 重新生成网页和 site/
