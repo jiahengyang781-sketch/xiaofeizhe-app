@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "消费者行为学 · 期末通关｜红字版",
+  "short_name": "消费行为通关",
+  "description": "鲸鱼娘大肥鱼陪你过期末：61个红字考点、8道主观题模板、56张记忆闪卡、40道自测题、考前10分钟。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5efe3",
+  "theme_color": "#f5efe3",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
